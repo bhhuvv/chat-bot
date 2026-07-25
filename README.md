@@ -31,11 +31,10 @@ AI-Chatbot/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/AI-Chatbot.git
+git clone https://github.com/bhhuvv/AI-Chatbot.git
 cd AI-Chatbot
 ```
 
-Replace `yourusername` with your GitHub username.
 
 ### 2. Install dependencies
 
